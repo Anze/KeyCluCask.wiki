@@ -25,11 +25,11 @@ Sample:
 
 **Modifiers**: `shift`, `control`, `option`, `command`, `fn`.
 
-_NOTE_: aware that unlike other modifiers `fn` modifier does affect keyCode value
+_NOTE_: be aware that `fn` unlike other modifiers does affect key code value
 
 **KeyCode**: is represents the virtual key codes used in keyboard events (CGKeyCode).
 
-Easiest way to identify keyCode is to use [Key Codes.app](https://manytricks.com/keycodes/)
+Easiest way to identify key code is to use [Key Codes.app](https://manytricks.com/keycodes/)
 
 
 
