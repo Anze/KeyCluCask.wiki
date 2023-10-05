@@ -2,7 +2,7 @@ KeyClu exporting and importing Custom Shortcuts into `.keyclu` files. The file i
 
 Each block begins with the App Bundle ID (e.g., `com.googlecode.iterm2`). A "Group Title" must be included, which can have any string value, as it will be utilized in the future. Within each group, you'll find definitions for Shortcuts.
 
-Each Shortcut is represented by an array containing a title, modifiers (if any), and a keyCode. If a Shortcut does not have registered keys, the keyCode is set to -1, and the modifiers field is left empty.
+Each Shortcut is represented by an array containing a title, modifiers (if any), and a key code. If a Shortcut does not have registered keys, the key code is set to -1, and the modifiers field is left empty.
 
 Sample:
 ```
