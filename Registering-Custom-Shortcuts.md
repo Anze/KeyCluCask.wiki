@@ -14,10 +14,10 @@ _NOTE_: registering workflows may not be flawless.
 
 Be aware that `fn` unlike other modifiers does affect key code value.
 
-Example registering `fn+<left arrow>` in three ways:
-1. `fn+<left arrow>` -> shows `fn` `↖`
+Example registering `fn <left arrow>` in three ways:
+1. `fn <left arrow>` -> shows `fn` `↖`
 2. `fn`, `<left arrow>` -> shows `fn` `←`
-3. `fn`, `fn+<left arrow>` -> shows `↖`
+3. `fn`, `fn <left arrow>` -> shows `↖`
 
 All cases are valid shortcuts, while only 1 and 3 is correct and would work as expected.
 
