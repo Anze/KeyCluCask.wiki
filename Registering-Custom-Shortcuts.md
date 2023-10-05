@@ -1,4 +1,4 @@
-KeyClu support presenting manually registered Custom Shortcuts.
+KeyClu support displaying manually registered Custom Shortcuts, globally and per application.
 
 Shortcuts can be registered in two ways:
 * the usual method (press the shortcut, such as `⌘+⌃+C`)
