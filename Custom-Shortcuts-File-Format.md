@@ -10,7 +10,7 @@ Sample:
     "com.googlecode.iterm2": {
         "Group Title":[
             ["Copy string", "command+control", 8],
-            ["Paste string", "command+option", 35]
+            ["Paste string", "command+option", 35],
             ["Show/hide window", "option+shift", 13],
             ["Undecided", "", -1]
         ]
