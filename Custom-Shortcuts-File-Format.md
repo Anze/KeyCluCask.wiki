@@ -1,4 +1,4 @@
-KeyClu exporting and importing Custom Shortcuts into `.keyclu` files. The file is essentially a plain text file, but it contains data structured in JSON format.
+KeyClu exporting and importing Custom Shortcuts `.keyclu` files. The file is essentially a plain text file, it contains data structured in JSON format.
 
 Each block begins with the App Bundle ID (e.g., `com.googlecode.iterm2`). A "Group Title" must be included, which can have any string value, as it will be utilized in the future. Within each group, you'll find definitions for Shortcuts.
 
