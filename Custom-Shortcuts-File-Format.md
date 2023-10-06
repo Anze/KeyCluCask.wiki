@@ -25,7 +25,7 @@ Sample:
 
 **Modifiers**: `shift`, `control`, `option`, `command`, `fn`.
 
-_NOTE_: be aware that `fn` unlike other modifiers does affect key code value
+_NOTE_: be aware that `fn` unlike other modifiers does affect key code value when `fn` key is active, but do not affect if key code provided.
 
 **KeyCode**: is represents the virtual key codes used in keyboard events (CGKeyCode).
 
