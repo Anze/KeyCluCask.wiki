@@ -1,6 +1,6 @@
 ## Table of Contents  
 * [Custom Shortcuts File Format](https://github.com/Anze/KeyCluCask/wiki/Custom-Shortcuts-‐-File-Format)
-* [Registering Custom Shortcuts](https://github.com/Anze/KeyCluCask/wiki/Custom-Shortcuts-‐-Registering)
+* [Custom Shortcuts Registering](https://github.com/Anze/KeyCluCask/wiki/Custom-Shortcuts-‐-Registering)
 * [FAQ](https://github.com/Anze/KeyCluCask/wiki/FAQ)
 * [Configuration](#configuration)
 
