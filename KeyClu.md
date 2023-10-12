@@ -1,4 +1,3 @@
-# KeyClu Wiki
 ## User Manual
 * [Custom Shortcuts File Format](https://github.com/Anze/KeyCluCask/wiki/Custom-Shortcuts-‐-File-Format)
 * [Custom Shortcuts Registering](https://github.com/Anze/KeyCluCask/wiki/Custom-Shortcuts-‐-Registering)
