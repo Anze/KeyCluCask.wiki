@@ -6,11 +6,12 @@ KeyClu support 3rd party software.
 
 ## CustomShortcuts
 
-With [CustomShortcuts](https://www.houdah.com/customShortcuts/) you can customize shortcuts directly from KeyClu.
+With [CustomShortcuts](https://www.houdah.com/customShortcuts/) you can customize shortcuts from KeyClu.
 
-Achieve this in 2 steps:
-* Enable `CustomShortcuts` in Settings -> Integrations.
-* Right click on the element you want to change shortcut and pick `Customize`
+Achieve this in 3 steps:
+* Download and install [CustomShortcuts](https://www.houdah.com/customShortcuts/)
+* Enable `CustomShortcuts` in Settings -> Integrations
+* Click on action sign near the menu element you want to change shortcut and pick `Customize`
 
 ## CLI params
 
