@@ -16,5 +16,5 @@ To help solve issue, please perform next actions:
   - `~/Library/Application\ Support/CrashReporter` for file looking like `KeyClu_A271FA3D-EF62-5FD9-92B1-01C9993C3552.plist`
   - `~/Library/Logs/DiagnosticReports` for file looking like `KeyClu-2024-02-20-213349.ips` with latest time
 
-Please try to pick latest file and send those files to sms[@]tatarenkov.name.
+Please try to pick latest file and attach them to the issue or send those files with issue description to sms[@]tatarenkov.name.
 Your cooperation will help to resolve issue more effectively.
