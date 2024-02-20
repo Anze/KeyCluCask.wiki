@@ -10,6 +10,7 @@ To help solve issue, please perform next actions:
   - what app was active
   - what language was active
   - what macOS version
+  - what you were doing that might have caused the crash
 - run the `defaults read com.0804team.KeyClu` command in terminal and save output to the file
 - check directories for files (would be enough 1 file from each dir if there are any):
   - `~/Library/Application\ Support/CrashReporter` for file looking like `KeyClu_A271FA3D-EF62-5FD9-92B1-01C9993C3552.plist`
