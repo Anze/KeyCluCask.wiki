@@ -8,7 +8,7 @@ Probably you have huge amount of bookmarks in browser. To fix this you may try t
 To help solve issue, please perform next actions:
 - write details that may help to investigate issue, like:
   - what app was active
-  - what language was active
+  - what keyboard layout was active
   - what macOS version
   - what you were doing that might have caused the crash
 - run the `defaults read com.0804team.KeyClu` command in terminal and save output to the file
@@ -17,4 +17,5 @@ To help solve issue, please perform next actions:
   - `~/Library/Logs/DiagnosticReports` for file looking like `KeyClu-2024-02-20-213349.ips` with latest time
 
 Please try to pick latest file and attach them to the issue or send those files with issue description to sms[@]tatarenkov.name.
+
 Your cooperation will help to resolve issue more effectively.
