@@ -1,8 +1,8 @@
 <img src="https://github.com/Anze/KeyCluCask/blob/main/img/keyclu.png?raw=true" height="128"/>
 
 ## User Manual
-* [Custom Shortcuts File Format](https://github.com/Anze/KeyCluCask/wiki/Custom-Shortcuts-‐-File-Format)
-* [Custom Shortcuts Registering](https://github.com/Anze/KeyCluCask/wiki/Custom-Shortcuts-‐-Registering)
+* [My Shortcuts File Format](https://github.com/Anze/KeyCluCask/wiki/My-Shortcuts-‐-File-Format)
+* [My Shortcuts Registering](https://github.com/Anze/KeyCluCask/wiki/My-Shortcuts-‐-Registering)
 * [3rd party integration](https://github.com/Anze/KeyCluCask/wiki/Intergrations)
 * [FAQ](https://github.com/Anze/KeyCluCask/wiki/FAQ)
 * [Configuration](#configuration)
