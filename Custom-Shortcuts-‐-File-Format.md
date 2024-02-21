@@ -29,12 +29,6 @@ Sample:
             ["Leave comment", "", 46],
             ["Link to page", "", 40],
             ["Watch", "", 13]
-        ],
-        "Reddit": [
-            ["New post", "", 8],
-            ["Open navigation", "", 12],
-            ["Vote Down", "", 6],
-            ["Vote Up", "", 0]
         ]
     }
 }
