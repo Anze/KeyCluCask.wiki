@@ -4,9 +4,7 @@
 * [FAQ](https://github.com/Anze/KeyCluCask/wiki/FAQ)
 * [Configuration](#configuration)
 * [3rd party integrations](#integrations)
-* [My Shortcuts File Format](https://github.com/Anze/KeyCluCask/wiki/My-Shortcuts-‐-File-Format)
-* [My Shortcuts Registering](https://github.com/Anze/KeyCluCask/wiki/My-Shortcuts-‐-Registering)
-
+* [My Shortcuts](https://github.com/Anze/KeyCluCask/wiki/My-Shortcuts)
 
 <a name="configuration"/>
 
