@@ -1,5 +1,3 @@
-## CLI params
-
 It is possible to manipulate KeyClu running instance via passing CLI params.
 
 Pass params to: `/Applications/KeyClu.app/Contents/MacOS/KeyClu`
