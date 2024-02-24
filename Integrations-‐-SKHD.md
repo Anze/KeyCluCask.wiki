@@ -3,8 +3,8 @@ At the moment KeyClu support reading .skhdrc file for hotkeys with limitation.
 ## Supported Shortcuts
 
 * keys as literals, e.g. `a` or `1`
-* keys as kVK_ANSI_A
-* keys as hex, e.g. 0x2b
+* keys as `kVK_ANSI_A`
+* keys as hex, e.g. `0x2b`
 
 ## Not Supported elements
 
