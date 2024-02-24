@@ -19,6 +19,6 @@ KeyClu can be customised to your needs. To configure KeyClu click on the status 
 KeyClu support 3rd party software.
 
 * [CustomShortcuts](https://github.com/Anze/KeyCluCask/wiki/Intergrations-%E2%80%90-CustomShortcuts)
-* [SKHD](https://github.com/Anze/KeyCluCask/wiki/Integrations-%E2%80%90-SKHD)
+* [skhd](https://github.com/Anze/KeyCluCask/wiki/Integrations-%E2%80%90-skhd)
 * [CLI params](https://github.com/Anze/KeyCluCask/wiki/Integrations-%E2%80%90-CLI-params)
 
