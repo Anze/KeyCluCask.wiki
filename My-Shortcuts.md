@@ -56,14 +56,20 @@ __NOTE__: registering workflows migh be not flawless.
 
 Be aware that `fn` unlike other modifiers might affect key code value.
 
-Example 1: registering `fn <left arrow>` in three ways:
+_Example 1_
+
+Registering `fn <left arrow>` in three ways:
+
 1. `fn <left arrow>` -> shows `fn` `↖`
 2. `fn`, `<left arrow>` -> shows `fn` `←`
 3. `fn`, `fn <left arrow>` -> shows `↖`
 
 All cases are valid shortcuts, while only 1 and 3 is correct and would work as expected.
 
-Example 2: registering `fn F` in three ways:
+_Example 2_
+
+Registering `fn F` in three ways:
+
 1. `fn F` -> shows `fn` `F`
 2. `fn`, `F` -> shows `fn` `F`
 3. `fn`, `fn F` -> shows `F`
