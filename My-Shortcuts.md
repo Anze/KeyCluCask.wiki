@@ -52,9 +52,9 @@ Shortcuts can be registered in two ways:
 
 Custom shortcut keys are displayed according to the current keyboard layout, but can also be adjusted to show them in the default English keyboard layout.
 
-__NOTE__: registering workflows migh be not flawless.
+__NOTE 1__: registering workflows migh be not flawless.
 
-Be aware that `fn` unlike other modifiers might affect key code value.
+__NOTE 2__: be aware that `fn` unlike other modifiers might affect key code value.
 
 _Example 1_
 
