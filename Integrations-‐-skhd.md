@@ -1,4 +1,4 @@
-**KeyClu** currently supports reading `.skhdrc` files for hotkeys, but there are some limitations in place.
+**KeyClu** currently supports reading `~/.skhdrc` file for hotkeys, but there are some limitations in place.
 
 ## Supported Shortcuts
 
