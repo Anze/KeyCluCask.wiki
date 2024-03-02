@@ -2,7 +2,7 @@ KeyClu support additional values to support flexible configuration.
 
 Configuration supported via updating `Additional.plist` file, that is read upon application start. This file is an plain `xml` dictionary file.
 
-## Params
+## Adjustable
 * [Browsers](#browsers)
 
 ## Browsers
