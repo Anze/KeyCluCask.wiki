@@ -1,5 +1,5 @@
 ### How to open Settings when icon is hidden?
-To open Settings window simply launch app again or quickly press `⌃`(control) key 3 times.
+To open Settings window simply launch app again.
 
 ### KeyClu stop responding when using in browser
 Probably you have huge amount of bookmarks in browser. To fix this you may try to enable "Limit amount of menu items for browsers" option in "Advanced Presets". There is also a chance that you using new browser, which might be not recognized by KeyClu. To help KeyClu recognize your browser, please refer to [this page](https://github.com/Anze/KeyCluCask/wiki/Additional-configuration#browsers).
