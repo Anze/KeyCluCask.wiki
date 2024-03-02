@@ -1,6 +1,6 @@
 KeyClu support additional values to support flexible configuration.
 
-Configuration supported via `Additional.plist` file, that is read upon application start. This file is a plain `xml` dictionary file.
+Configuration supported via `Additional.plist` file, that is read upon application start. This is a plain `xml` dictionary file.
 
 Usual file location: `/Applications/KeyClu.app/Contents/Resources/Additional.plist`.
 
