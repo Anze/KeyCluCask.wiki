@@ -7,6 +7,7 @@ Usual file location: `/Applications/KeyClu.app/Contents/Resources/Additional.pli
 
 ## Adjustable
 * [Browsers](#browsers)
+* [skhd](#skhdrc)
 
 ## Browsers
 
@@ -21,3 +22,11 @@ It is possible to include other app identifiers in this list. The downside is th
     <string>com.apple.Safari</string>
 </array>
 ```
+
+## skhdrc
+
+skhdrc list helps KeyClu to check all possible files of skhdrc for shortcuts. Files checked in listed order.
+
+Limitations:
+* env variable supported only if it listed in the beginning of the path
+* relative path is not supported
