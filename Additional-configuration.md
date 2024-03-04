@@ -7,7 +7,7 @@ Usual file location: `/Applications/KeyClu.app/Contents/Resources/Additional.pli
 
 ## Adjustable
 * [Browsers](#browsers)
-* [skhd](#skhdrc)
+* [skhdrc](#skhdrc)
 
 ## Browsers
 
