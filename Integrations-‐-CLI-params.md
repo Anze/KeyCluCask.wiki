@@ -7,4 +7,5 @@ Supported params:
 * `--toggle-persistent` - trigger to show(hide) persistent panel
 * `--toggle-panel` - trigger to show(hide) panel 
   * `--sheet skhd` - pass `skhd` to show skhd hotkeys (if enabled)
+  * `--columns 5` - optional, to present list with *suggested* number of columns
   
