@@ -1,6 +1,6 @@
 **KeyClu** currently supports reading **skhdrc** format file for hotkeys, but there are some limitations in place.
 
-Files reading in particular order:
+Files read in a exact order:
 ```
 $XDG_CONFIG_HOME/skhd/skhdrc
 $HOME/.config/skhd/skhdrc
