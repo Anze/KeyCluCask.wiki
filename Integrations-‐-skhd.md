@@ -1,4 +1,11 @@
-**KeyClu** currently supports reading `~/.skhdrc` file for hotkeys, but there are some limitations in place.
+**KeyClu** currently supports reading **skhdrc** format file for hotkeys, but there are some limitations in place.
+
+Files reading in particular order:
+```
+$XDG_CONFIG_HOME/skhd/skhdrc
+$HOME/.config/skhd/skhdrc
+$HOME/.skhdrc
+```
 
 ## Supported Shortcuts
 
