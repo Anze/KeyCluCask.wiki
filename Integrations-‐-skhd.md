@@ -1,11 +1,12 @@
 **KeyClu** currently supports reading **skhdrc** format file for hotkeys, but there are some limitations in place.
 
-Files read in a exact order:
+By default files read in a exact order:
 ```
 $XDG_CONFIG_HOME/skhd/skhdrc
 $HOME/.config/skhd/skhdrc
 $HOME/.skhdrc
 ```
+The order of file reading can be adjusted as needed. Please refer to [additional configuration](https://github.com/Anze/KeyCluCask/wiki/Additional-configuration#skhdrc) for more details.
 
 ## Supported Shortcuts
 
