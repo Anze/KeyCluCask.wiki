@@ -1,3 +1,7 @@
+## KeyClu Extensions collection
+
+KeyClu have a [collection](https://github.com/Anze/KeyCluExtensions) of hotkeys for apps that aren't reflected in the menu as shortcuts.
+
 ## Export File Format
 
 KeyClu exporting and importing Custom Shortcuts `.keyclu` files. The file is essentially a plain text file, it contains data structured in JSON format.
