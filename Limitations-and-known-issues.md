@@ -22,4 +22,4 @@ Example list of affected apps:
 - Firefox [2,4,5]
 - Google Chrome [2]
 - DaVinci Resolve [5]
-
+- Tabby [1]
