@@ -19,7 +19,7 @@ Appreciate your understanding.
 
 Example list of affected apps:
 - Finder [1,2,4]
-- Firefox [2,4]
+- Firefox [2,4,5]
 - Google Chrome [2]
 - DaVinci Resolve [5]
 
