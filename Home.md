@@ -3,6 +3,7 @@
 ## User Manual
 * [FAQ](https://github.com/Anze/KeyCluCask/wiki/FAQ)
 * [Configuration](#configuration)
+* [Limitations and known issues](https://github.com/Anze/KeyCluCask/wiki/Limitations-and-known-issues)
 * [3rd party integrations](#integrations)
 * [My Shortcuts](https://github.com/Anze/KeyCluCask/wiki/My-Shortcuts)
 
