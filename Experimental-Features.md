@@ -6,3 +6,7 @@ defaults write com.0804Team.KeyClu experimental 1
 ```
 
 `Experimental Features` section would be available in the Settings -> Advanced Presets
+
+Experimental Features:
+- Show all menu items
+- Filtering shortcuts (search box)
