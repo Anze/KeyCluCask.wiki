@@ -12,6 +12,9 @@ Probably you have huge amount of bookmarks in browser. To fix this you may try t
 ### MacOS Keyboard shortcuts are not displayed
 Sometimes, macOS may not automatically update the file containing keyboard shortcuts. To resolve this issue, you can manually refresh the settings by toggling any option in the Keyboard Shortcuts section of System Preferences. Simply unchecking and then rechecking any option can trigger the update and ensure that the settings are properly saved.
 
+### Can KeyCue custom shortcuts be imported?
+Although the native .kcustom format is not supported, there is a [Converter](https://github.com/Anze/KeyCluConverter) available that can convert basic shortcuts to the format used by KeyClu.
+
 ### KeyClu just crashed
 To help solve issue, please perform next actions:
 - write details that may help to investigate issue, like:
