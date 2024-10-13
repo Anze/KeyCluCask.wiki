@@ -14,6 +14,7 @@ Here is a list:
 3. May have difficulty handling or displaying menus that are represented by icons or images
 4. May have difficulty handling or displaying hidden app's menu items
 5. May not display shortcuts that applications are programmed to respond to, if those are listed dynamically in the app's menu
+6. Displaying shortcuts may take some time due to the app's internal behaviour
 
 Appreciate your understanding.
 
@@ -23,3 +24,4 @@ Example list of affected apps:
 - Google Chrome [2]
 - DaVinci Resolve [5]
 - Tabby [1]
+- Godot [6]
