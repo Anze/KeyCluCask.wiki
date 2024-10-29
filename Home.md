@@ -9,7 +9,7 @@
 
 ## Configuration
 
-KeyClu can be customised to your needs. To configure KeyClu click on the status bar menu icon or launch app again and open the Settings.
+KeyClu can be customised to your needs. To configure KeyClu click on the status bar menu icon or launch app again to open the Settings.
 
 Also there is an [Additional configuration](https://github.com/Anze/KeyCluCask/wiki/Additional-configuration) available.
 
