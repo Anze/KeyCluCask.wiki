@@ -4,6 +4,7 @@ Configuration supported via `Additional.plist` file, that is read upon applicati
 
 Usual file location: `/Applications/KeyClu.app/Contents/Resources/Additional.plist`.
 
+⚠️ `Additional.plist` file is overwritten during app update.
 
 ## Adjustable
 * [Browsers](#browsers)
