@@ -4,7 +4,7 @@ KeyClu has limitations and known issues.
 
 KeyClu can not display shortcuts and/or hotkeys, if those are not listed in the app's menu. To cover this case you may use `My Shortcuts` section in `Settings`, to add (or import) missing shortcuts.
 
-Please check [KeyClu Extensions](https://github.com/Anze/KeyCluExtensions) page for apps shortcuts.
+Please check [KeyClu Extensions](https://github.com/Anze/KeyCluExtensions) page for apps shortcuts collection.
 
 ## Known Issues
 
