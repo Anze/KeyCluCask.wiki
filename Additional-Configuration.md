@@ -26,7 +26,9 @@ It is possible to include other app identifiers in this list. The downside is th
 
 ## skhdrc
 
-skhdrc list helps KeyClu to check all possible files of skhdrc for shortcuts. Files checked in listed order.
+skhdrc list helps KeyClu to check all possible files of skhdrc for shortcuts to list it. Files checked in listed order.
+
+Details of integration can be found on [integration shkd page](https://github.com/Anze/KeyCluCask/wiki/Integrations-%E2%80%90-skhd).
 
 Limitations:
 * env variable supported only if it listed in the beginning of the path
