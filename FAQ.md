@@ -6,6 +6,8 @@ Unfortunately KeyClu only have access to App's menus. In some applications hotke
 
 You may share those custom shortcuts with others by submitting your exported file to [KeyClu Extensions collection](https://github.com/Anze/KeyCluExtensions).
 
+Also please check if the app listed under [known-issues](https://github.com/Anze/KeyCluCask/wiki/Limitations-and-known-issues#known-issues).
+
 ### KeyClu stop responding when using in browser
 Probably you have huge amount of bookmarks in browser. To fix this you may try to enable "Limit amount of menu items for browsers" option in "Advanced Presets". There is also a chance that you using new browser, which might be not recognized by KeyClu. To help KeyClu recognize your browser, please refer to [this page](https://github.com/Anze/KeyCluCask/wiki/Additional-configuration#browsers).
 
