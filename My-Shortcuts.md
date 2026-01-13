@@ -51,8 +51,8 @@ Easiest way to identify key code is to use [Key Codes.app](https://manytricks.co
 KeyClu support displaying manually registered Custom Shortcuts, globally and per application.
 
 Shortcuts can be registered in two ways:
-* the usual method (press the shortcut, such as `⌘ ⌃ C`)
-* or separately (press `⌘`, then `⌃`, then `C`, with the non-modifier key being the last to press)
+* the usual method (press the shortcut, such as `⌘`+`⌃`+`C` simultaneously)
+* or separately (press `⌘` and release, then `⌃`, then `C`, with the non-modifier key being the last to press)
 
 Custom shortcut keys are displayed according to the current keyboard layout, but can also be adjusted to show them in the default English keyboard layout.
 
@@ -64,9 +64,9 @@ _Example 1_
 
 Registering `fn <left arrow>` in three ways:
 
-1. `fn <left arrow>` -> shows `fn` `↖`
-2. `fn`, `<left arrow>` -> shows `fn` `←`
-3. `fn`, `fn <left arrow>` -> shows `↖`
+1. `fn <left arrow>` &rarr; shows `fn` `↖`
+2. `fn`, `<left arrow>` &rarr; shows `fn` `←`
+3. `fn`, `fn <left arrow>` &rarr; shows `↖`
 
 All cases are valid shortcuts, while only 1 and 3 is correct and would work as expected.
 
@@ -74,9 +74,9 @@ _Example 2_
 
 Registering `fn F` in three ways:
 
-1. `fn F` -> shows `fn` `F`
-2. `fn`, `F` -> shows `fn` `F`
-3. `fn`, `fn F` -> shows `F`
+1. `fn F` &rarr; shows `fn` `F`
+2. `fn`, `F` &rarr; shows `fn` `F`
+3. `fn`, `fn F` &rarr; shows `F`
 
 All cases are valid shortcuts, while only 1 and 2 is correct and would work as expected.
 
