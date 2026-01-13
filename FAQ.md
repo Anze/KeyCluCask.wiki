@@ -2,7 +2,7 @@
 To open Settings window simply launch app again.
 
 ### Hotkeys for [app] are not displayed
-Unfortunately KeyClu only have access to App's menus. In some applications hotkeys is not presented (reflected) in the menu. There is a solution for this case: you can add hotkeys to special list, just go to the `Settings` -> `My Shortcuts`, pick your application, click on "+ Shortcut" button. Add title and register shortcut, click checkbox mark. With latest KeyClu version you need to allow it to show those shortcuts by toggle "MyShortcuts" in `Settings` -> `Integrations`.
+Unfortunately KeyClu only have access to App's menus. In some applications hotkeys is not presented (reflected) in the menu. There is a solution for this case: you can add hotkeys to special list, just go to the `Settings` &rarr; `My Shortcuts`, pick your application, click on "+ Shortcut" button. Add title and register shortcut, click checkbox mark. With latest KeyClu version you need to allow it to show those shortcuts by toggle "MyShortcuts" in `Settings` &rarr; `Integrations`.
 
 You may share those custom shortcuts with others by submitting your exported file to [KeyClu Extensions collection](https://github.com/Anze/KeyCluExtensions).
 
