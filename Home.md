@@ -9,8 +9,7 @@
 
 ## Configuration
 
-KeyClu can be customised to your needs. To configure KeyClu click on the status bar menu icon or launch app again to open the Settings.
-
+App can be customized to suit your needs. To open Settings, click the menu bar icon or launch the app again.
 Also there is an [Additional configuration](https://github.com/Anze/KeyCluCask/wiki/Additional-configuration) available.
 
 ## Integrations
@@ -19,5 +18,8 @@ KeyClu support 3rd party software.
 
 * [CustomShortcuts](https://github.com/Anze/KeyCluCask/wiki/Intergrations-%E2%80%90-CustomShortcuts)
 * [skhd](https://github.com/Anze/KeyCluCask/wiki/Integrations-%E2%80%90-skhd)
+* [Jitouch2](https://github.com/Anze/KeyCluCask/wiki/Integrations-%E2%80%90-Jitouch2)
+* [macOS Shortcuts](https://github.com/Anze/KeyCluCask/wiki/Integrations-%E2%80%90-macOS-Shortcuts)
+* [macOS Gestures](https://github.com/Anze/KeyCluCask/wiki/Integrations-%E2%80%90-macOS-Gestures)
 * [CLI params](https://github.com/Anze/KeyCluCask/wiki/Integrations-%E2%80%90-CLI-params)
 
