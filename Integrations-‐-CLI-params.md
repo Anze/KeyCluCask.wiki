@@ -7,7 +7,10 @@ Supported params for panels:
 * `--toggle-persistent` - trigger to show(hide) persistent panel
 * `--toggle-panel` - trigger to show(hide) panel 
   * `--columns 5` - optional, to present list with *suggested* number of columns
-  * `--sheet macos` - pass `macos` to display macOS Keyboard Shortcuts
+  * `--sheet keyclu` - pass `keyclu` to display My Shortcuts (global)
+  * `--sheet macos` - pass `macos` or `macosShortcuts` to display macOS Keyboard Shortcuts
+  * `--sheet macosGestures` - pass `macosGestures` to display macOS Trackpad Gestures
+  * `--sheet jitouch` - pass `jitouch` to display Jitouch2 Trackpad Gestures (if enabled)
   * `--sheet skhd` - pass `skhd` to display skhd hotkeys (if enabled)
     * `--mode skhdmode` - pass `skhdmode` to display skhd hotkeys only for `skhdmode` mode
 
